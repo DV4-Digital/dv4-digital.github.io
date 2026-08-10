@@ -51,6 +51,24 @@
     --text-title-sub: #12804E;   /* section heading text */
   }
 
+  .theme-purple {
+  --panel:          #4F2F6B;   /* card background */
+  --panel-hover:    #653D88;   /* card background on hover */
+  --line:           #2E1C3D;   /* hairline borders */
+  --signal:         #B07CF0;   /* icons and focus accent */
+  --signal-soft:    rgba(176, 124, 240, 0.16);
+  --text-title-sub: #6D2FB0;   /* section heading text */
+}
+  .theme-orange {
+    --panel: #6B3A12; /* card background */
+    --panel-hover: #8A4A18; /* card background on hover */
+    --line: #3D210A; /* hairline borders */
+    --signal: #FF9F43; /* icons and focus accent */
+    --signal-soft: rgba(255, 159, 67, 0.16);
+    --text-title-sub: #D96B00; /* section heading text */
+}
+
+
 
   *, *::before, *::after { box-sizing: border-box; }
   html { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
@@ -425,16 +443,12 @@
           ]
         },
 
-        {
-          name: "Diagrams",
-          icon: "flow",
-          items: [
-            { title: "Onboarding Process", desc: "Follow the step-by-step onboarding flow.", url: "https://miro.com/app/board/uXjVH5Sx59k=/?share_link_id=628062082119" },
-            { title: "Model Delivery Process", desc: "See how models move from build to release.", url: "https://miro.com/app/board/uXjVH5BkEko=/?share_link_id=884663780542" },
-            { title: "Enterprise Current State", desc: "Review the current-state architecture.", url: "https://miro.com/app/board/uXjVH5ChN6Q=/?share_link_id=145789788225" },
-            { title: "Data Model", desc: "Browse core entities and relationships.", url: "https://miro.com/app/board/uXjVH5CuzuA=/?share_link_id=197386603162" }
-          ]
-        },
+        // {
+        //   name: "Diagrams",
+        //   icon: "flow",
+        //   items: [
+        //   ]
+        // },
 
         {
           name: "AI Capability",
@@ -467,6 +481,37 @@
           ]
         }
 
+      ]
+    },
+    {
+      heading: "Process Diagrams",
+      icon: "network",
+      theme: "purple",
+      groups: [
+        {
+          name: "WIP",
+          icon: "network",
+          items: [
+            { title: "Enterprise Service Desk", desc: "Service desk process for intake of request to fulfillment", url: "https://miro.com/app/board/uXjVH2IlEnE=/?focusWidget=3458764679630368226" },
+            { title: "Onboarding Process", desc: "Follow the step-by-step onboarding flow.", url: "https://miro.com/app/board/uXjVH5Sx59k=/?share_link_id=628062082119" }
+          ]
+        }
+      ]
+    },
+
+        {
+      heading: "Solution Development",
+      icon: "database",
+      theme: "orange",
+      groups: [
+        {
+          name: "Diagrams",
+          icon: "database",
+          items: [
+            { title: "Enterprise Onboarding App", desc: "Miro board for Enterprise Application Onboarding App", url: "https://miro.com/app/board/uXjVH2IlEnE=/?focusWidget=3458764679630368226" }
+            
+          ]
+        }
       ]
     },
 
