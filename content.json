@@ -17,7 +17,7 @@
           ]
         },
         {
-          "name": "Engagement",
+          "name": "WIP",
           "icon": "network",
           "items": [
             {
@@ -33,40 +33,13 @@
           "items": []
         },
         {
-          "name": "Enterprise Data Strategy",
+          "name": "WIP",
           "icon": "target",
           "items": [
             {
-              "title": "Definition & Aims",
-              "desc": "Read the strategy's definition and goals.",
-              "url": "https://miro.com/app/board/uXjVH5MAuA4=/?share_link_id=826865509429"
-            }
-          ]
-        },
-        {
-          "name": "Policies",
-          "icon": "shield",
-          "items": [
-            {
-              "title": "Enterprise Data Principles",
-              "desc": "Governing principles for how we use data.",
-              "url": "https://miro.com/app/board/uXjVH5MS9-4=/?share_link_id=661509655924"
-            },
-            {
-              "title": "Enterprise Digital Principles",
-              "desc": "Governing principles for digital practice.",
-              "url": "https://miro.com/app/board/uXjVH5MDSgU=/?share_link_id=459163242219"
-            }
-          ]
-        },
-        {
-          "name": "Models",
-          "icon": "database",
-          "items": [
-            {
-              "title": "DDL",
-              "desc": "Reference schema and table definitions.",
-              "url": "https://miro.com/app/board/uXjVH5M2xN4=/?share_link_id=184433836485"
+              "title": "Enterprise Data Strategy",
+              "desc": "TBC",
+              "url": "https://scottishwater365.sharepoint.com/:p:/r/sites/T-Enterprise/Shared%20Documents/Mobilisation/Theme%20Leads/Digital%20Lead/Data%20%26%20Digital%20Strategy%20-%20WIP.pptx?d=wfc9981c12d1043c3b26826c3e8ef95f0&csf=1&web=1&e=h2VTVj"
             }
           ]
         }
@@ -87,7 +60,7 @@
               "url": "https://miro.com/app/board/uXjVH2IlEnE=/?focusWidget=3458764679630368226"
             },
             {
-              "title": "Onboarding Process",
+              "title": "CDE Onboarding Process",
               "desc": "Follow the step-by-step onboarding flow.",
               "url": "https://miro.com/app/board/uXjVH5Sx59k=/?share_link_id=628062082119"
             }
