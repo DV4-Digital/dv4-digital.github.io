@@ -1,0 +1,135 @@
+{
+  "version": "2026-08-10.1",
+  "sections": [
+    {
+      "heading": "Content",
+      "icon": "layers",
+      "groups": [
+        {
+          "name": "Management",
+          "icon": "kanban",
+          "items": [
+            {
+              "title": "Digital - KanBan",
+              "desc": "Track work items and delivery status.",
+              "url": "https://scottishwater365.sharepoint.com/sites/T-Enterprise/Lists/Digital%20and%20IT%20Requests/AllItems.aspx?viewid=2825d48f%2Dd541%2D43f7%2Dbb01%2D35fe2e318546&newTargetListUrl=%2Fsites%2FT%2DEnterprise%2FLists%2FDigital%20and%20IT%20Requests&viewpath=%2Fsites%2FT%2DEnterprise%2FLists%2FDigital%20and%20IT%20Requests%2FAllItems%2Easpx"
+            }
+          ]
+        },
+        {
+          "name": "Engagement",
+          "icon": "network",
+          "items": [
+            {
+              "title": "Stakeholder Map",
+              "desc": "See key stakeholders and how they connect.",
+              "url": "https://miro.com/app/board/uXjVH5TZIJM=/?share_link_id=332034157546"
+            }
+          ]
+        },
+        {
+          "name": "AI Capability",
+          "icon": "spark",
+          "items": []
+        },
+        {
+          "name": "Enterprise Data Strategy",
+          "icon": "target",
+          "items": [
+            {
+              "title": "Definition & Aims",
+              "desc": "Read the strategy's definition and goals.",
+              "url": "https://miro.com/app/board/uXjVH5MAuA4=/?share_link_id=826865509429"
+            }
+          ]
+        },
+        {
+          "name": "Policies",
+          "icon": "shield",
+          "items": [
+            {
+              "title": "Enterprise Data Principles",
+              "desc": "Governing principles for how we use data.",
+              "url": "https://miro.com/app/board/uXjVH5MS9-4=/?share_link_id=661509655924"
+            },
+            {
+              "title": "Enterprise Digital Principles",
+              "desc": "Governing principles for digital practice.",
+              "url": "https://miro.com/app/board/uXjVH5MDSgU=/?share_link_id=459163242219"
+            }
+          ]
+        },
+        {
+          "name": "Models",
+          "icon": "database",
+          "items": [
+            {
+              "title": "DDL",
+              "desc": "Reference schema and table definitions.",
+              "url": "https://miro.com/app/board/uXjVH5M2xN4=/?share_link_id=184433836485"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Process Diagrams",
+      "icon": "network",
+      "theme": "purple",
+      "groups": [
+        {
+          "name": "WIP",
+          "icon": "network",
+          "items": [
+            {
+              "title": "Enterprise Service Desk",
+              "desc": "Service desk process for intake of request to fulfillment",
+              "url": "https://miro.com/app/board/uXjVH2IlEnE=/?focusWidget=3458764679630368226"
+            },
+            {
+              "title": "Onboarding Process",
+              "desc": "Follow the step-by-step onboarding flow.",
+              "url": "https://miro.com/app/board/uXjVH5Sx59k=/?share_link_id=628062082119"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Solution Development",
+      "icon": "database",
+      "theme": "orange",
+      "groups": [
+        {
+          "name": "Diagrams",
+          "icon": "database",
+          "items": [
+            {
+              "title": "Enterprise Onboarding App",
+              "desc": "Miro board for Enterprise Application Onboarding App",
+              "url": "https://miro.com/app/board/uXjVH2IlEnE=/?focusWidget=3458764679630368226"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Workshops",
+      "icon": "workshop",
+      "theme": "green",
+      "groups": [
+        {
+          "name": "Workshops",
+          "icon": "workshop",
+          "items": [
+            {
+              "title": "Reality Capture - Workshop",
+              "desc": "Collaboration board for requirements capture.",
+              "url": "https://miro.com/app/board/uXjVH2gSFTs=/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
