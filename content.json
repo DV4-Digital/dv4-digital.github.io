@@ -1,5 +1,5 @@
 {
-  "version": "2026-08-10.1",
+  "version": "2026-09-03.1",
   "sections": [
     {
       "heading": "Content",
@@ -23,7 +23,7 @@
             {
               "title": "Stakeholder Map",
               "desc": "See key stakeholders and how they connect.",
-              "url": "https://miro.com/app/board/uXjVH5TZIJM=/?share_link_id=332034157546"
+              "url": "https://scottishwater365.sharepoint.com/sites/T-Enterprise/Lists/Stakeholders/AllItems.aspx"
             }
           ]
         },
@@ -99,6 +99,11 @@
               "title": "Reality Capture - Workshop",
               "desc": "Collaboration board for requirements capture.",
               "url": "https://miro.com/app/board/uXjVH2gSFTs=/"
+            },
+            {
+              "title":"Digital Delivery Framework",
+              "desc": "Data based scenarios to support the workshop",
+              "url":"https://miro.com/app/board/uXjVH2nkTwI=/"
             }
           ]
         }
