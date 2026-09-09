@@ -24,6 +24,11 @@
               "title": "Stakeholder Map",
               "desc": "See key stakeholders and how they connect.",
               "url": "https://scottishwater365.sharepoint.com/sites/T-Enterprise/Lists/Stakeholders/AllItems.aspx"
+            },
+            {
+              "title":"Enterprise Target Architecture",
+              "desc":"Initial target vision for an integrated data driven architecture for the Enterprise",
+              "url":"https://miro.com/app/board/uXjVH5ChN6Q=/"
             }
           ]
         },
