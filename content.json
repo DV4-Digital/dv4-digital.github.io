@@ -35,7 +35,13 @@
         {
           "name": "AI Capability",
           "icon": "spark",
-          "items": []
+          "items": [
+            {
+              "title":"AI Strategy",
+              "desc":"",
+              "url":"https://miro.com/app/board/uXjVHoyWkJc=/"
+            }
+          ]
         },
         {
           "name": "WIP",
